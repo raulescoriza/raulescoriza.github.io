@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mappa – Rehab Body Map · Case study</title>
-<meta name="description" content="Case study: an interactive body map that screens for red flags, gauges how irritable the pain is and picks a starting exercise level. Shoulder and knee. Designed by Raúl Escoriza, physiotherapist and Android developer.">
+<meta name="description" content="Case study: an interactive body map that screens for red flags, gauges how irritable the pain is and picks a starting exercise level. Eight body regions. Designed by Raúl Escoriza, physiotherapist and Android developer.">
 <meta property="og:title" content="Mappa – Rehab body map · Case study">
 <meta property="og:description" content="How a rehab app decides whether it is safe to show exercises, where to start and when to progress. Designed by a physiotherapist.">
 <meta property="og:image" content="https://raulescoriza.github.io/assets/photo.jpg">
@@ -171,7 +171,7 @@ footer a{font-weight:600}
   <div>
     <div class="eyebrow">Case study · Rehabilitation &amp; fitness</div>
     <h1>Tap where it hurts. Get exercises with clinical reasoning.</h1>
-    <p class="lead">An interactive body map that screens for red flags, gauges how irritable the pain is and picks a starting exercise level, the way a physiotherapist would. Shoulder and knee are live.</p>
+    <p class="lead">An interactive body map that screens for red flags, gauges how irritable the pain is and picks a starting exercise level, the way a physiotherapist would. All eight body regions are live.</p>
     <div class="benefits"><span>Red-flag screening</span><span>Starting level by irritability</span><span>Clear stop rules</span></div>
     <div class="cta"><a class="btn solid" href="https://raulescoriza.github.io/mappa/" target="_blank" rel="noopener">Try the live demo ↗</a><a class="btn" href="https://github.com/raulescoriza/mappa" target="_blank" rel="noopener">Code on GitHub ↗</a></div>
   </div>
@@ -233,7 +233,7 @@ footer a{font-weight:600}
   <div class="eyebrow">How it works</div>
   <h2>From a body region to a safe, graded progression</h2>
   <div class="steps">
-    <div class="card step"><div class="n">1</div><h3>Pick a region</h3><p>Tap the area on the body, or pick it from a list. Regions follow anatomy, not vague labels like “leg”. Shoulder and knee are available now.</p></div>
+    <div class="card step"><div class="n">1</div><h3>Pick a region</h3><p>Tap the area on the body, or pick it from a list. Regions follow anatomy, not vague labels like “leg”. All eight are available: the joints on the front of the body, the neck and lower back on the back.</p></div>
     <div class="card step"><div class="n">2</div><h3>Answer a few questions</h3><p>One question per screen: a short safety screen first, then three questions on how irritable the pain is. A “yes” to a red flag stops the flow and says where to go.</p></div>
     <div class="card step"><div class="n">3</div><h3>Start at the right level</h3><p>Get the exercises for your starting level, with dosage, how to do them, what to change if they hurt, and when to stop.</p></div>
   </div>
@@ -340,6 +340,30 @@ footer a{font-weight:600}
   </div>
 </div></section>
 
+<section><div class="wrap">
+  <div class="eyebrow">Design decisions · All regions</div>
+  <h2>Eight regions, one condition each</h2>
+  <p class="muted" style="max-width:820px;margin-top:16px">After the knee, six more regions were drafted with an AI agent from published guidance and reviewed by me one at a time. To keep each one reviewable, every region covers one typical condition for now; others get a calm “not covered yet” message instead of a plan that does not fit.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>What each region covers</h3>
+      <ul>
+        <li><strong>Neck:</strong> non-specific neck pain · <strong>Lower back:</strong> non-specific low back pain</li>
+        <li><strong>Elbow:</strong> tennis elbow · <strong>Wrist &amp; hand:</strong> wrist pain from overuse</li>
+        <li><strong>Hip:</strong> load-related hip pain · <strong>Ankle:</strong> Achilles tendon pain</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Clinical calls I made</h3>
+      <ul>
+        <li>Cauda equina is an emergency question in every lower-limb region, not only the lower back.</li>
+        <li>Neck pain after a crash or fall goes to A&amp;E the same day, and to the emergency number if the arms tingle or feel weak.</li>
+        <li>One pain rule for every region: progress at ≤ 3/10, reduce the load from 4/10.</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
 <section class="alt"><div class="wrap">
   <div class="eyebrow">Interface decisions</div>
   <h2>Calm, clear, one step at a time</h2>
@@ -355,9 +379,9 @@ footer a{font-weight:600}
   <div class="eyebrow">Status</div>
   <h2>Where the project is</h2>
   <div class="next">
-    <div class="card"><div class="status done">Done</div><h3>React prototype</h3><p>Shoulder and knee: body map, safety screen, irritability, starting level and plan. No accounts, no backend, nothing stored. Unit and end-to-end tests run on every pull request.</p></div>
-    <div class="card"><div class="status todo">Next</div><h3>Interface and content</h3><p>A more detailed body map and visual polish. Then detail text for the other exercises: 1 of 16 has it today, each one clinically reviewed before it ships.</p></div>
-    <div class="card"><div class="status later">Later</div><h3>Check-in, regions &amp; video</h3><p>Save progress on the device (still no account or server) to turn on the weekly check-in. More regions, and exercise videos.</p></div>
+    <div class="card"><div class="status done">Done</div><h3>React prototype</h3><p>All eight regions: body map, safety screen, irritability, starting level and plan. No accounts, no backend, nothing stored. Unit and end-to-end tests run on every pull request.</p></div>
+    <div class="card"><div class="status todo">Next</div><h3>Interface and content</h3><p>A more detailed body map and visual polish. Then detail text for the other exercises: 1 of 63 has it today, each one clinically reviewed before it ships.</p></div>
+    <div class="card"><div class="status later">Later</div><h3>Check-in, regions &amp; video</h3><p>Save progress on the device (still no account or server) to turn on the weekly check-in. More than one condition per region, and exercise videos.</p></div>
   </div>
 </div></section>
 
