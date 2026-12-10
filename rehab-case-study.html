@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mappa – Rehab Body Map · Case study</title>
-<meta name="description" content="Case study: an interactive body map that links anatomical regions to exercises graded by symptom, level and recovery phase. Designed by Raúl Escoriza, physiotherapist and Android developer.">
+<meta name="description" content="Case study: an interactive body map that screens for red flags, gauges how irritable the pain is and picks a starting exercise level. Shoulder and knee. Designed by Raúl Escoriza, physiotherapist and Android developer.">
 <meta property="og:title" content="Mappa – Rehab body map · Case study">
 <meta property="og:description" content="How a rehab app decides whether it is safe to show exercises, where to start and when to progress. Designed by a physiotherapist.">
 <meta property="og:image" content="https://raulescoriza.github.io/assets/photo.jpg">
@@ -144,21 +144,36 @@ footer a{font-weight:600}
   section{padding:72px 0}
   .float.f1{right:0;top:250px}
 }
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;padding:12px 20px;border-radius:999px;border:1.5px solid var(--ink)}
+.btn.solid{background:var(--ink);color:#fff}
+.btn:hover{border-color:var(--primary);color:var(--primary)}
+.btn.solid:hover{background:var(--primary);color:#fff}
+.screen .stage{display:flex;flex-direction:column;align-items:center}
+.screen .toggle.small{margin-top:4px;font-size:11px}
+.sheet .sub{margin:4px 0 12px}
+.float.f2{bottom:-48px}
+.sheet .row .change{font-size:13px;font-weight:600;color:var(--primary)}
+.sheet .go{display:block;text-align:center;background:var(--ink);color:#fff;border-radius:999px;padding:10px;font-size:14px;font-weight:600;margin-top:4px}
+.ui{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:40px}
+.ui .card p{color:var(--muted);font-size:15px;margin-top:8px}
+@media (max-width:900px){.ui{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
   <a class="back" href="index.html">← Raúl Escoriza</a>
-  <span class="chip accent">Concept · in development</span>
+  <span class="chip primary">Prototype · live demo</span>
 </div></nav>
 
 <header class="hero"><div class="wrap">
   <div>
     <div class="eyebrow">Case study · Rehabilitation &amp; fitness</div>
     <h1>Tap where it hurts. Get exercises with clinical reasoning.</h1>
-    <p class="lead">An interactive body map that links every anatomical region to exercises graded by symptom, level and recovery phase — designed by a physiotherapist.</p>
-    <div class="benefits"><span>Physio-designed progressions</span><span>Red-flag screening</span><span>Plain-language cues</span></div>
+    <p class="lead">An interactive body map that screens for red flags, gauges how irritable the pain is and picks a starting exercise level, the way a physiotherapist would. Shoulder and knee are live.</p>
+    <div class="benefits"><span>Red-flag screening</span><span>Starting level by irritability</span><span>Clear stop rules</span></div>
+    <div class="cta"><a class="btn solid" href="https://raulescoriza.github.io/mappa/" target="_blank" rel="noopener">Try the live demo ↗</a><a class="btn" href="https://github.com/raulescoriza/mappa" target="_blank" rel="noopener">Code on GitHub ↗</a></div>
   </div>
   <div class="visual" aria-hidden="true">
     <div class="blob"></div>
@@ -166,30 +181,26 @@ footer a{font-weight:600}
       <div class="top">
         <div class="time">9:41</div>
         <h4>Where does it hurt?</h4>
-        <div class="sub">Tap a region on the body</div>
-        <div class="toggle"><span class="on">Front</span><span>Back</span></div>
+        <div class="sub">Tap the body, or pick from a list</div>
       </div>
-      <svg width="170" height="340" viewBox="0 0 200 400">
-        <g fill="#D8D2C6">
-          <ellipse cx="100" cy="24" rx="20" ry="24"/><rect x="92" y="44" width="16" height="14" rx="4"/>
-          <rect x="60" y="54" width="80" height="130" rx="24"/><rect x="34" y="62" width="22" height="150" rx="11"/>
-          <rect x="144" y="62" width="22" height="150" rx="11"/><rect x="60" y="172" width="80" height="44" rx="20"/>
-          <rect x="62" y="206" width="34" height="190" rx="17"/><rect x="104" y="206" width="34" height="190" rx="17"/>
-        </g>
-        <g fill="#0E6B5C" fill-opacity=".55">
-          <circle cx="66" cy="66" r="5"/><circle cx="100" cy="145" r="5"/><circle cx="79" cy="197" r="5"/>
-          <circle cx="121" cy="197" r="5"/><circle cx="79" cy="300" r="5"/><circle cx="79" cy="385" r="5"/><circle cx="121" cy="385" r="5"/>
-        </g>
-        <circle cx="134" cy="66" r="23" fill="#E2603F" fill-opacity=".22"/><circle cx="134" cy="66" r="9" fill="#E2603F"/>
+      <div class="stage">
+      <svg width="134" height="250" viewBox="0 0 236 440">
+        <image href="assets/mappa-body-front.webp" x="0" y="0" width="236" height="440"/>
+        <circle cx="118.7" cy="88" r="3" fill="#9AA39F"/><circle cx="50.2" cy="172" r="3" fill="#9AA39F"/><circle cx="187.2" cy="172" r="3" fill="#9AA39F"/><circle cx="31" cy="224" r="3" fill="#9AA39F"/><circle cx="206.4" cy="224" r="3" fill="#9AA39F"/><circle cx="90" cy="228" r="3" fill="#9AA39F"/><circle cx="147.4" cy="228" r="3" fill="#9AA39F"/><circle cx="71.2" cy="408" r="3" fill="#9AA39F"/><circle cx="166.2" cy="408" r="3" fill="#9AA39F"/>
+        <circle cx="173.4" cy="120" r="24" fill="#0E6B5C" fill-opacity=".14"/><circle cx="173.4" cy="120" r="10.8" fill="none" stroke="#0E6B5C" stroke-width="1.5"/><circle cx="173.4" cy="120" r="3.8" fill="#0E6B5C"/><circle cx="81" cy="322" r="18" fill="#0E6B5C" fill-opacity=".14"/><circle cx="81" cy="322" r="8.1" fill="none" stroke="#0E6B5C" stroke-width="1.5"/><circle cx="81" cy="322" r="2.9" fill="#0E6B5C"/><circle cx="156.4" cy="322" r="18" fill="#0E6B5C" fill-opacity=".14"/><circle cx="156.4" cy="322" r="8.1" fill="none" stroke="#0E6B5C" stroke-width="1.5"/><circle cx="156.4" cy="322" r="2.9" fill="#0E6B5C"/>
+        <circle cx="64" cy="120" r="24" fill="#E2603F" fill-opacity=".3"/><circle cx="64" cy="120" r="10.8" fill="none" stroke="#E2603F" stroke-width="1.5"/><circle cx="64" cy="120" r="3.8" fill="#E2603F"/>
       </svg>
+      <div class="toggle small"><span class="on">Front</span><span>Back</span></div>
+      </div>
       <div class="sheet">
         <div class="handle"></div>
-        <div class="row"><strong>Right shoulder</strong><span class="chip accent">Selected</span></div>
-        <div class="filters"><span class="chip neutral">Pain lifting arm</span><span class="chip neutral">Moderate</span></div>
-        <div class="ex"><i></i><div><b>Band external rotation</b><small>3 × 12–15 · Level 2</small></div></div>
+        <div class="row"><strong>Right shoulder</strong></div>
+        <div class="sub">Ready for the assessment?</div>
+        <div class="go">Continue</div>
+        <div class="sub" style="text-align:center;margin:8px 0 0">or <span class="change">pick another region</span></div>
       </div>
     </div></div>
-    <div class="float f1"><span class="dot">2</span><div><b>Ready for Level 2</b><span class="muted">Pain ≤ 3/10 at the weekly check-in</span></div></div>
+    <div class="float f1"><span class="dot">2</span><div><b>Starting at Level 2</b><span class="muted">Moderate irritability</span></div></div>
     <div class="float f2"><span class="dot">✓</span><div><b>Safety screen passed</b><span class="muted">No red flags reported</span></div></div>
   </div>
 </div></header>
@@ -211,8 +222,8 @@ footer a{font-weight:600}
       <h3>My role in this project</h3>
       <ul>
         <li><strong>Clinical logic:</strong> screening, irritability classification, dosage and progression criteria, from my practice as a physiotherapist.</li>
-        <li><strong>Product &amp; UX design:</strong> flow, screens and visual design in Figma.</li>
-        <li><strong>Implementation:</strong> a React prototype of the shoulder flow is next, built AI-assisted.</li>
+        <li><strong>Product &amp; UX design:</strong> the flow and every screen decision. First designs in Figma, later rounds chosen from mock-ups at phone and desktop size.</li>
+        <li><strong>Implementation:</strong> a React + TypeScript prototype, built with AI coding agents one pull request at a time. I review every change, and I use the project to learn TypeScript and React.</li>
       </ul>
     </div>
   </div>
@@ -222,9 +233,9 @@ footer a{font-weight:600}
   <div class="eyebrow">How it works</div>
   <h2>From a body region to a safe, graded progression</h2>
   <div class="steps">
-    <div class="card step"><div class="n">1</div><h3>Pick a region</h3><p>Tap the area on a front or back body map. Regions follow anatomy — knee, hip, lumbar spine — not vague labels like “leg”.</p></div>
-    <div class="card step"><div class="n">2</div><h3>Describe what you feel</h3><p>Filter by symptom, irritability and recovery phase. Answers that suggest a red flag stop the flow and point you to a professional.</p></div>
-    <div class="card step"><div class="n">3</div><h3>Follow a graded progression</h3><p>Get a short set with dosage, clear cues and the criteria to move up a level — or step back.</p></div>
+    <div class="card step"><div class="n">1</div><h3>Pick a region</h3><p>Tap the area on the body, or pick it from a list. Regions follow anatomy, not vague labels like “leg”. Shoulder and knee are available now.</p></div>
+    <div class="card step"><div class="n">2</div><h3>Answer a few questions</h3><p>One question per screen: a short safety screen first, then three questions on how irritable the pain is. A “yes” to a red flag stops the flow and says where to go.</p></div>
+    <div class="card step"><div class="n">3</div><h3>Start at the right level</h3><p>Get the exercises for your starting level, with dosage, how to do them, what to change if they hurt, and when to stop.</p></div>
   </div>
 </div></section>
 
@@ -245,10 +256,10 @@ footer a{font-weight:600}
     <div class="down"></div>
 
     <div class="frow">
-      <div><div class="node n-dec"><div class="tag">Step 2 · Decision</div><h3>Red-flag screen — 5 yes/no questions</h3><p>Trauma with deformity or inability to lift the arm · pain with exertion plus chest pain, breathlessness or cold sweat · fever or a red, hot, swollen joint · cancer history, unexplained weight loss or constant night pain · tingling down the arm or progressive weakness.</p></div>
-      <div class="why">Safety comes before engagement. Screening runs before any exercise is visible, even though it adds friction to the first session.</div></div>
+      <div><div class="node n-dec"><div class="tag">Step 2 · Decision</div><h3>Red-flag screen: 5 yes/no questions, most urgent first</h3><p>Trauma with deformity or inability to lift the arm · pain with exertion plus chest pain, breathlessness or cold sweat · fever or a red, hot, swollen joint · cancer history, unexplained weight loss or constant night pain · tingling down the arm or progressive weakness.</p></div>
+      <div class="why">Safety comes before engagement. Screening runs before any exercise is visible, even though it adds friction. The questions are asked in order of urgency, so the flow can stop at the first “yes” without asking the rest.</div></div>
       <div class="arrow-r"></div>
-      <div class="branch"><div class="node n-stop"><div class="tag">Any “yes” → stop</div><h3>Show a referral, not exercises</h3><p>Trauma → A&amp;E · chest symptoms → emergency number · fever / hot joint → urgent doctor · cancer, weight loss, night pain → GP · neurological signs → doctor. Each answer maps to its own urgency level and copy.</p></div></div>
+      <div class="branch"><div class="node n-stop"><div class="tag">First “yes” → stop</div><h3>Show a referral, not exercises</h3><p>Trauma → A&amp;E · chest symptoms → emergency number · fever / hot joint → urgent doctor · cancer, weight loss, night pain → GP · neurological signs → doctor. Each answer maps to its own urgency level and copy.</p></div></div>
     </div>
     <div class="down">All “no”</div>
 
@@ -283,8 +294,8 @@ footer a{font-weight:600}
     <div class="down">Weekly check-in</div>
 
     <div class="frow">
-      <div><div class="node n-dec"><div class="tag">Step 5 · Decision</div><h3>Symptom response over the last week</h3><p>Pain during exercise · pain the next morning compared with baseline · all sets completed without shrugging the shoulder.</p></div>
-      <div class="why">Progress by symptom response, not by calendar. The same rule works for every level, so the logic stays explainable.</div></div>
+      <div><div class="node n-dec"><div class="tag">Step 5 · Decision · in the engine, screen not shown yet</div><h3>Symptom response over the last week</h3><p>Pain during exercise · pain the next morning compared with baseline · all sets completed without shrugging the shoulder.</p></div>
+      <div class="why">Progress by symptom response, not by calendar. The same rule works for every level, so the logic stays explainable. The check-in screen is hidden until progress can be saved between visits: a check-in that forgets your plan would be a fake.</div></div>
       <div class="arrow-r"></div>
       <div class="branch">
         <div class="node n-out"><div class="tag">≤ 3/10 during, next morning same or better, full sets</div><h3>Level up</h3><p>If the load was reduced, restore it first.</p></div>
@@ -306,16 +317,51 @@ footer a{font-weight:600}
 </div></section>
 
 <section><div class="wrap">
-  <div class="eyebrow">Status</div>
-  <h2>Where the project is</h2>
-  <div class="next">
-    <div class="card"><div class="status done">Done</div><h3>Product design</h3><p>Landing, body-map screen and the full shoulder decision flow, designed in Figma.</p></div>
-    <div class="card"><div class="status todo">Next</div><h3>React prototype</h3><p>Body map → shoulder → screening → starting level → three exercises. No accounts, no backend.</p></div>
-    <div class="card"><div class="status later">Later</div><h3>More regions &amp; video</h3><p>Knee and lumbar spine flows, and exercise demos with a consistent AI-generated avatar.</p></div>
+  <div class="eyebrow">Design decisions · Knee</div>
+  <h2>A second region with the same engine, new data</h2>
+  <p class="muted" style="max-width:820px;margin-top:16px">Scope: load-related knee pain without a recent injury, such as kneecap pain or early knee osteoarthritis. The knee content was drafted with an AI agent from published guidance, then reviewed and confirmed by me.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>What changes from the shoulder</h3>
+      <ul>
+        <li><strong>Red flags:</strong> unable to walk after a fall or twist (adapted from the Ottawa knee rules) · a swollen, warm, painful calf (possible clot) · fever or a hot knee · cancer, weight loss or constant night pain · numbness or weakness in the leg.</li>
+        <li><strong>Out of scope:</strong> recent surgery · locking or giving way · fast swelling after an injury. These need a hands-on exam.</li>
+        <li><strong>Levels:</strong> 1 wall sit, quadriceps set · 2 sit to stand, glute bridge, side-lying hip abduction · 3 step-up, split squat, single-leg bridge.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What stays the same</h3>
+      <ul>
+        <li>The three irritability questions and the starting levels.</li>
+        <li>The check-in thresholds: progress at ≤ 3/10, reduce the load from 4/10.</li>
+        <li>The engine, the flow and the screens. The knee is one data file; a test with a fake region checks that a new region never needs more.</li>
+      </ul>
+    </div>
   </div>
 </div></section>
 
-<div class="disclaimer">Concept prototype. Not intended to diagnose, and not a substitute for an assessment by a healthcare professional.</div>
+<section class="alt"><div class="wrap">
+  <div class="eyebrow">Interface decisions</div>
+  <h2>Calm, clear, one step at a time</h2>
+  <div class="ui">
+    <div class="card"><h3>One question per screen</h3><p>As in the GOV.UK and NHS design patterns. Each answer is one decision, and a “yes” to a red flag can end the flow straight away. Red flags use calm wording and simple icons, not injury images.</p></div>
+    <div class="card"><h3>The body stays on screen</h3><p>During the questions the body zooms to the chosen region, with a progress bar, so you always know what you are answering about and how much is left.</p></div>
+    <div class="card"><h3>Exercise detail with a stop line</h3><p>Each exercise opens a page with how to do it, what to make easier or harder, and why it is in the plan. The line that says when to stop is always visible. The pain numbers there come from the same thresholds as the check-in, so the two can never disagree.</p></div>
+    <div class="card"><h3>Accessible by default</h3><p>Every region can also be picked from a list. Dialogs are the native <code>&lt;dialog&gt;</code>, so focus and Escape work. Animations are skipped when the person asks for reduced motion, and automated accessibility checks (axe) run on every pull request.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow">Status</div>
+  <h2>Where the project is</h2>
+  <div class="next">
+    <div class="card"><div class="status done">Done</div><h3>React prototype</h3><p>Shoulder and knee: body map, safety screen, irritability, starting level and plan. No accounts, no backend, nothing stored. Unit and end-to-end tests run on every pull request.</p></div>
+    <div class="card"><div class="status todo">Next</div><h3>Interface and content</h3><p>A more detailed body map and visual polish. Then detail text for the other exercises: 1 of 16 has it today, each one clinically reviewed before it ships.</p></div>
+    <div class="card"><div class="status later">Later</div><h3>Check-in, regions &amp; video</h3><p>Save progress on the device (still no account or server) to turn on the weekly check-in. More regions, and exercise videos.</p></div>
+  </div>
+</div></section>
+
+<div class="disclaimer">Portfolio prototype. Not intended to diagnose, and not a substitute for an assessment by a healthcare professional.</div>
 
 <footer><div class="wrap">
   <div><h2>Designed by Raúl Escoriza</h2><p>Physiotherapist turned Android developer · Munich</p></div>
