@@ -193,7 +193,6 @@ footer a{font-weight:600}
       <div class="toggle small"><span class="on">Front</span><span>Back</span></div>
       </div>
       <div class="sheet">
-        <div class="handle"></div>
         <div class="row"><strong>Right shoulder</strong></div>
         <div class="sub">Ready for the assessment?</div>
         <div class="go">Continue</div>
@@ -370,7 +369,9 @@ footer a{font-weight:600}
   <div class="ui">
     <div class="card"><h3>One question per screen</h3><p>As in the GOV.UK and NHS design patterns. Each answer is one decision, and a “yes” to a red flag can end the flow straight away. Red flags use calm wording and simple icons, not injury images.</p></div>
     <div class="card"><h3>The body stays on screen</h3><p>During the questions the body zooms to the chosen region, with a progress bar, so you always know what you are answering about and how much is left.</p></div>
-    <div class="card"><h3>Exercise detail with a stop line</h3><p>Each exercise opens a page with how to do it, what to make easier or harder, and why it is in the plan. The line that says when to stop is always visible. The pain numbers there come from the same thresholds as the check-in, so the two can never disagree.</p></div>
+    <div class="card"><h3>A first screen with one decision</h3><p>The app opens on one card over a blurred body: “Portfolio demo, not for clinical use” and a single start button. What Mappa does, the regions and this case study sit behind an (i) button, so the notice is not lost in other text.</p></div>
+    <div class="card"><h3>Exercise detail with a stop line</h3><p>Each of the 63 exercises opens a page with how to do it, what to make easier or harder, and why it is in the plan, drafted with an AI agent and reviewed by me. The line that says when to stop is always visible. The pain numbers there come from the same thresholds as the check-in, so the two can never disagree.</p></div>
+    <div class="card"><h3>Nothing leaves the device</h3><p>No server, no accounts, nothing stored. The fonts ship with the app instead of loading from Google Fonts, which would send every visitor’s IP address to Google.</p></div>
     <div class="card"><h3>Accessible by default</h3><p>Every region can also be picked from a list. Dialogs are the native <code>&lt;dialog&gt;</code>, so focus and Escape work. Animations are skipped when the person asks for reduced motion, and automated accessibility checks (axe) run on every pull request.</p></div>
   </div>
 </div></section>
@@ -379,8 +380,8 @@ footer a{font-weight:600}
   <div class="eyebrow">Status</div>
   <h2>Where the project is</h2>
   <div class="next">
-    <div class="card"><div class="status done">Done</div><h3>React prototype</h3><p>All eight regions: body map, safety screen, irritability, starting level and plan. No accounts, no backend, nothing stored. Unit and end-to-end tests run on every pull request.</p></div>
-    <div class="card"><div class="status todo">Next</div><h3>Interface and content</h3><p>A more detailed body map and visual polish. Then detail text for the other exercises: 1 of 63 has it today, each one clinically reviewed before it ships.</p></div>
+    <div class="card"><div class="status done">Done</div><h3>React prototype</h3><p>All eight regions: body map, safety screen, irritability, starting level and plan, with a reviewed detail page for each of the 63 exercises. No accounts, no backend, nothing stored. Unit and end-to-end tests run on every pull request.</p></div>
+    <div class="card"><div class="status todo">Next</div><h3>Interface</h3><p>A more detailed body map and visual polish.</p></div>
     <div class="card"><div class="status later">Later</div><h3>Check-in, regions &amp; video</h3><p>Save progress on the device (still no account or server) to turn on the weekly check-in. More than one condition per region, and exercise videos.</p></div>
   </div>
 </div></section>
